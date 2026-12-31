@@ -1,0 +1,12 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"android": "2.2091",
+		"win": "2.2091"
+	},
+	"id": "dotjpeg4.editor-splashes",
+	"name": "Editor Splashes",
+	"version": "v1.0.0",
+	"developer": "DotJPEG4",
+	"description": "Adds random Minecraft-style splash texts under the object count in the editor pause menu."
+}
