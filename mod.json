@@ -1,12 +1,14 @@
 {
 	"geode": "6.2.0",
 	"gd": {
+		"win": "2.2091",
 		"android": "2.2091",
-		"win": "2.2091"
+		"mac": "2.2091",
+		"ios": "2.2091"
 	},
-	"id": "dotjpeg4.editor-splashes",
-	"name": "Editor Splashes",
 	"version": "v1.0.0",
+	"id": "dotjpeg4.actual-garage",
+	"name": "Actual Garage",
 	"developer": "DotJPEG4",
-	"description": "Adds random Minecraft-style splash texts under the object count in the editor pause menu."
+	"description": "Adds a sliding garage door opening animation when entering the Garage."
 }
